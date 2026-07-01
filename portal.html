@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portal — The One Charitable Trust</title>
+  <meta name="description" content="Track your impact, manage your UPI mandate, and download your tax certificate.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"><span class="logo-mark-inner">1</span></span>
+        <span>
+          <span class="logo-text-main" style="display:block;">தி ஒன்</span>
+          <span class="logo-text-sub">THE ONE TRUST</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="causes.html" class="nav-link">Causes</a>
+        <a href="impact.html" class="nav-link">Impact</a>
+        <a href="transparency.html" class="nav-link">Transparency</a>
+        <a href="portal.html" class="nav-link active">My Portal</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="donate.html" class="btn-cta">Start My ₹1/Day</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="causes.html">Causes</a>
+      <a href="impact.html">Impact</a>
+      <a href="transparency.html">Transparency</a>
+      <a href="portal.html">My Portal</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <div class="page-body" style="padding-top:48px;">
+
+    <div class="portal-head">
+      <div>
+        <h1>Welcome back, Manigandan</h1>
+        <div class="sub">Member since March 2026 · 96-day streak</div>
+      </div>
+      <div class="portal-tags">
+        <span class="portal-tag">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          100-day badge in 4 days
+        </span>
+        <span class="portal-tag">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          80G Certificate
+        </span>
+      </div>
+    </div>
+
+    <div class="portal-grid">
+
+      <!-- My Impact -->
+      <div class="portal-card">
+        <div class="impact-row-head">
+          <h3 style="margin:0;">My Impact — this year</h3>
+          <span class="total">₹360</span>
+        </div>
+
+        <div class="impact-bar-row">
+          <div class="impact-bar-label"><span>Disaster Relief Support</span><strong style="color:#7A1F2B;">₹252</strong></div>
+          <div class="impact-bar-track"><div class="impact-bar-fill" style="width:70%; background:#7A1F2B;"></div></div>
+        </div>
+        <div class="impact-bar-row">
+          <div class="impact-bar-label"><span>Education &amp; Talent Support</span><strong style="color:#E8A33D;">₹61</strong></div>
+          <div class="impact-bar-track"><div class="impact-bar-fill" style="width:17%; background:#E8A33D;"></div></div>
+        </div>
+        <div class="impact-bar-row">
+          <div class="impact-bar-label"><span>Healthcare Support</span><strong style="color:#5C7A5C;">₹47</strong></div>
+          <div class="impact-bar-track"><div class="impact-bar-fill" style="width:13%; background:#5C7A5C;"></div></div>
+        </div>
+
+        <div class="impact-note">Your contributions helped fund cyclone relief kits in Nagapattinam this month.</div>
+      </div>
+
+      <!-- My Mandate -->
+      <div class="portal-card">
+        <h3>My Mandate</h3>
+        <div class="mandate-box">
+          <div class="mandate-status-row">
+            <span style="font-size:13px; color:#5A5346;">Status</span>
+            <span class="status-pill" id="mandate-status-pill">● Active</span>
+          </div>
+          <div class="mandate-amt" id="mandate-amt">₹30 / month</div>
+          <div class="mandate-meta">Next debit: 1 Jul 2026 · Ref #OAN-88421</div>
+        </div>
+        <div class="mandate-actions">
+          <button class="mandate-action-btn" id="pause-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            Pause mandate
+          </button>
+          <button class="mandate-action-btn danger" id="open-cancel-modal">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            Cancel mandate
+          </button>
+          <button class="mandate-action-btn ghost" id="download-cert-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download 80G Certificate
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Streak badges -->
+    <div class="portal-card">
+      <h3>Giving streak</h3>
+      <div class="streak-row">
+        <div class="streak-badge">
+          <div class="streak-ring earned"><div class="streak-ring-inner">30d</div></div>
+          <div class="streak-status">Earned</div>
+        </div>
+        <div class="streak-badge">
+          <div class="streak-ring current"><div class="streak-ring-inner">100d</div></div>
+          <div class="streak-status">4 days left</div>
+        </div>
+        <div class="streak-badge locked">
+          <div class="streak-ring"><div class="streak-ring-inner">365d</div></div>
+          <div class="streak-status">Locked</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Cancel mandate modal -->
+  <div class="modal-overlay" id="cancel-modal">
+    <div class="modal-box">
+      <h3>Cancel your mandate?</h3>
+      <p>You're welcome back anytime — your 96-day streak and impact history will be waiting for you.</p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" id="keep-giving-btn">Keep giving</button>
+        <button class="btn btn-maroon" id="confirm-cancel-btn">Confirm cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">தி ஒன் சாரிடிபிள் ட்ரஸ்ட் — a registered public charitable trust. Reg. No. •••••• · PAN: AAATO••••• · 80G &amp; 12A certified.</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    /* =========================================================
+       PORTAL ACTIONS — STUBS
+       In production, these call your backend, which in turn
+       calls Razorpay/Cashfree's mandate-management endpoints:
+         - Pause:  PATCH /subscriptions/{id}  { status: 'paused' }
+         - Cancel: POST  /subscriptions/{id}/cancel
+         - Cert:   GET   /donors/{id}/receipts/{year}.pdf
+       Replace setTimeout() blocks with real fetch() calls.
+       ========================================================= */
+
+    var cancelModal = document.getElementById("cancel-modal");
+
+    document.getElementById("open-cancel-modal").addEventListener("click", function () {
+      cancelModal.classList.add("open");
+    });
+    document.getElementById("keep-giving-btn").addEventListener("click", function () {
+      cancelModal.classList.remove("open");
+    });
+    cancelModal.addEventListener("click", function (e) {
+      if (e.target === cancelModal) cancelModal.classList.remove("open");
+    });
+
+    document.getElementById("confirm-cancel-btn").addEventListener("click", function () {
+      cancelModal.classList.remove("open");
+      document.getElementById("mandate-status-pill").textContent = "● Cancelled";
+      document.getElementById("mandate-status-pill").style.color = "#7A1F2B";
+      document.getElementById("mandate-status-pill").style.background = "#F4E3E0";
+      showToast("Mandate cancelled. You're always welcome back.");
+    });
+
+    document.getElementById("pause-btn").addEventListener("click", function (btn) {
+      var el = document.getElementById("pause-btn");
+      var paused = el.getAttribute("data-paused") === "true";
+      if (paused) {
+        el.setAttribute("data-paused", "false");
+        el.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> Pause mandate';
+        document.getElementById("mandate-status-pill").textContent = "● Active";
+        showToast("Mandate resumed. Thank you for coming back.");
+      } else {
+        el.setAttribute("data-paused", "true");
+        el.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg> Resume mandate';
+        document.getElementById("mandate-status-pill").textContent = "● Paused";
+        showToast("Mandate paused. Resume anytime, no penalty.");
+      }
+    });
+
+    document.getElementById("download-cert-btn").addEventListener("click", function () {
+      showToast("Generating your 80G certificate…");
+    });
+  </script>
+</body>
+</html>

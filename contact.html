@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — The One Charitable Trust</title>
+  <meta name="description" content="Reach the trust, or apply for support through our verification process.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"><span class="logo-mark-inner">1</span></span>
+        <span>
+          <span class="logo-text-main" style="display:block;">தி ஒன்</span>
+          <span class="logo-text-sub">THE ONE TRUST</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="causes.html" class="nav-link">Causes</a>
+        <a href="impact.html" class="nav-link">Impact</a>
+        <a href="transparency.html" class="nav-link">Transparency</a>
+        <a href="portal.html" class="nav-link">My Portal</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="donate.html" class="btn-cta">Start My ₹1/Day</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="causes.html">Causes</a>
+      <a href="impact.html">Impact</a>
+      <a href="transparency.html">Transparency</a>
+      <a href="portal.html">My Portal</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <div class="page-head">
+    <h1>Contact Us</h1>
+    <p>Questions, partnership ideas, or applying for support — we read everything.</p>
+  </div>
+
+  <div class="page-body">
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 32px;" class="contact-grid">
+
+      <div>
+        <form id="contact-form">
+          <div class="form-group">
+            <label class="form-label" for="cf-name">Full name</label>
+            <input class="form-input" type="text" id="cf-name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-email">Email</label>
+            <input class="form-input" type="email" id="cf-email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-reason">Reason for contact</label>
+            <select class="form-select" id="cf-reason">
+              <option>General question</option>
+              <option>Apply for support</option>
+              <option>Partnership / CSR</option>
+              <option>Press &amp; media</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-message">Message</label>
+            <textarea class="form-textarea" id="cf-message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-maroon btn-block">Send Message</button>
+        </form>
+      </div>
+
+      <div>
+        <div class="portal-card" style="margin-bottom:16px;">
+          <h3 style="margin-bottom:12px;">Reach us directly</h3>
+          <p style="font-size:13.5px; color:#5A5346; margin-bottom:8px;">care@theonetrust.org</p>
+          <p style="font-size:13.5px; color:#5A5346; margin-bottom:0;">+91 •••• ••••••</p>
+        </div>
+        <div class="portal-card">
+          <h3 style="margin-bottom:12px;">Applying for support?</h3>
+          <p style="font-size:13.5px; color:#5A5346; line-height:1.6;">Select "Apply for support" above and describe your situation. Our field team will follow up within 5 working days as part of our <a href="causes.html" style="color:#7A1F2B; font-weight:600;">verification process</a>.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <style>
+    @media (max-width: 760px) {
+      .contact-grid { grid-template-columns: 1fr !important; }
+    }
+  </style>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">தி ஒன் சாரிடிபிள் ட்ரஸ்ட் — a registered public charitable trust. Reg. No. •••••• · PAN: AAATO••••• · 80G &amp; 12A certified.</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    /* STUB: replace with a real POST to your backend or a form
+       service (e.g. Formspree, your own /api/contact endpoint). */
+    document.getElementById("contact-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      showToast("Message sent. We'll get back to you within 5 working days.");
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

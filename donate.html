@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start Giving — The One Charitable Trust</title>
+  <meta name="description" content="Set up your ₹30/month or ₹365/year UPI Autopay mandate in under a minute. Capped, transparent, cancel anytime.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"><span class="logo-mark-inner">1</span></span>
+        <span>
+          <span class="logo-text-main" style="display:block;">தி ஒன்</span>
+          <span class="logo-text-sub">THE ONE TRUST</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="causes.html" class="nav-link">Causes</a>
+        <a href="impact.html" class="nav-link">Impact</a>
+        <a href="transparency.html" class="nav-link">Transparency</a>
+        <a href="portal.html" class="nav-link">My Portal</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="donate.html" class="btn-cta">Start My ₹1/Day</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="causes.html">Causes</a>
+      <a href="impact.html">Impact</a>
+      <a href="transparency.html">Transparency</a>
+      <a href="portal.html">My Portal</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <div class="donate-wrap">
+
+    <!-- Step indicator -->
+    <div class="step-indicator">
+      <div class="step-dot active" data-step-dot="1">1</div>
+      <div class="step-bar" data-step-bar="1"></div>
+      <div class="step-dot" data-step-dot="2">2</div>
+      <div class="step-bar" data-step-bar="2"></div>
+      <div class="step-dot" data-step-dot="3">3</div>
+    </div>
+
+    <!-- ===== STEP 1: choose plan ===== -->
+    <div class="donate-step" data-step="1">
+      <h2>Choose your giving rhythm</h2>
+      <p class="sub">Both work out to roughly ₹1 a day.</p>
+
+      <div class="plan-grid">
+        <div class="plan-card selected" data-plan="monthly" tabindex="0" role="button" aria-pressed="true">
+          <div class="recommended-tag">RECOMMENDED</div>
+          <div class="amt">₹30</div>
+          <div class="per">/month</div>
+        </div>
+        <div class="plan-card" data-plan="yearly" tabindex="0" role="button" aria-pressed="false">
+          <div class="amt">₹365</div>
+          <div class="per">/year</div>
+        </div>
+      </div>
+
+      <div class="fee-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+        <span id="fee-note-text">₹29.40 reaches the cause (2% processing fee)</span>
+      </div>
+
+      <button class="btn btn-maroon btn-block" id="to-step-2">
+        Set Up UPI Autopay
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
+
+      <div class="lock-note">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px; margin-right:4px;"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        Capped at <span id="lock-amt">₹30</span>. We can never charge more without your separate approval.
+      </div>
+    </div>
+
+    <!-- ===== STEP 2: authorize mandate ===== -->
+    <div class="donate-step" data-step="2" style="display:none;">
+      <h2>Authorize your mandate</h2>
+      <p class="sub"><span id="step2-plan">₹30/month</span> · cancel anytime in one tap</p>
+
+      <div class="method-toggle">
+        <button class="method-btn active" data-method="qr">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><line x1="14" y1="14" x2="21" y2="14"/><line x1="14" y1="21" x2="21" y2="21"/><line x1="17" y1="14" x2="17" y2="21"/></svg>
+          Scan QR
+        </button>
+        <button class="method-btn" data-method="vpa">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+          Enter UPI ID
+        </button>
+      </div>
+
+      <div id="qr-panel" class="qr-box">
+        <div class="qr-visual">
+          <div class="qr-visual-center">
+            <div class="qr-pill">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#7A1F2B" stroke-width="1.6"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><line x1="14" y1="14" x2="21" y2="14"/><line x1="14" y1="21" x2="21" y2="21"/><line x1="17" y1="14" x2="17" y2="21"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="qr-help">Scan with any UPI app — PhonePe, GPay, Paytm</div>
+      </div>
+
+      <div id="vpa-panel" class="vpa-input-wrap" style="display:none;">
+        <input type="text" class="vpa-input" id="vpa-field" placeholder="yourname@upi" autocomplete="off">
+        <div class="field-error" id="vpa-error">Enter a valid UPI ID, like name@bank.</div>
+      </div>
+
+      <div class="trust-badges">
+        <span class="trust-badge">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11.8A5.5 5.5 0 0 0 12 5a5.5 5.5 0 0 0-8 5.2C4 17.5 12 22 12 22z"/></svg>
+          NPCI Verified
+        </span>
+        <span class="trust-badge">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11.8A5.5 5.5 0 0 0 12 5a5.5 5.5 0 0 0-8 5.2C4 17.5 12 22 12 22z"/></svg>
+          Razorpay Secured
+        </span>
+        <span class="trust-badge">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11.8A5.5 5.5 0 0 0 12 5a5.5 5.5 0 0 0-8 5.2C4 17.5 12 22 12 22z"/></svg>
+          80G Registered
+        </span>
+      </div>
+
+      <button class="btn btn-primary btn-block" id="authorize-btn">Approve in My UPI App</button>
+      <div class="back-link" id="back-to-1">← Back</div>
+    </div>
+
+    <!-- ===== STEP 3: confirmation ===== -->
+    <div class="donate-step" data-step="3" style="display:none;">
+      <div class="center">
+        <div class="success-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h2>You're in.</h2>
+        <p class="sub" id="confirm-detail">Your ₹30/month mandate is active.<br>First debit: 1 July 2026 · Mandate ref. #OAN-88421</p>
+
+        <div class="next-steps-box">
+          <div class="ns-title">What happens next</div>
+          <div class="ns-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Confirmation sent via SMS &amp; email
+          </div>
+          <div class="ns-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Your Impact Dashboard is ready now
+          </div>
+          <div class="ns-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Manage or cancel anytime from My Portal
+          </div>
+        </div>
+
+        <a href="portal.html" class="btn btn-maroon btn-block">
+          Go to My Impact Dashboard
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">தி ஒன் சாரிடிபிள் ட்ரஸ்ட் — a registered public charitable trust. Reg. No. •••••• · PAN: AAATO••••• · 80G &amp; 12A certified.</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    /* =========================================================
+       DONATE FLOW LOGIC
+       This is a STUB. It simulates the UPI Autopay journey with
+       client-side state only — no real money moves here.
+
+       ───────────────────────────────────────────────────────
+       INTEGRATION POINT FOR DEV TEAM:
+       Replace the `authorizeMandate()` function below with a
+       real call to your payment gateway's e-mandate/Autopay API
+       (Razorpay Subscriptions / Cashfree Autocollect), e.g.:
+
+         const order = await fetch('/api/create-mandate', {
+           method: 'POST',
+           body: JSON.stringify({ plan, vpa })
+         }).then(r => r.json());
+
+         const rzp = new Razorpay({
+           key: 'YOUR_PUBLIC_KEY', // never put secret key in frontend
+           subscription_id: order.subscription_id,
+           handler: function (response) {
+             // on success, call your backend to confirm + persist
+           }
+         });
+         rzp.open();
+
+       Your backend then listens for Razorpay/Cashfree webhooks
+       (subscription.activated, payment.captured, payment.failed,
+       subscription.cancelled) to update the donor's real status —
+       see the "Webhook requirements" section of the original
+       blueprint for the full event list.
+       ───────────────────────────────────────────────────────
+    ========================================================= */
+
+    var state = { plan: "monthly", method: "qr", vpa: "" };
+
+    var planMeta = {
+      monthly: { amt: "₹30", per: "/month", lockAmt: "₹30", fee: "₹29.40 reaches the cause (2% processing fee)", confirmLabel: "₹30/month" },
+      yearly:  { amt: "₹365", per: "/year", lockAmt: "₹365", fee: "₹357.70 reaches the cause (2% processing fee)", confirmLabel: "₹365/year" }
+    };
+
+    function goToStep(n) {
+      document.querySelectorAll(".donate-step").forEach(function (el) {
+        el.style.display = (el.getAttribute("data-step") === String(n)) ? "block" : "none";
+      });
+      document.querySelectorAll("[data-step-dot]").forEach(function (dot) {
+        var s = Number(dot.getAttribute("data-step-dot"));
+        dot.classList.remove("active", "done");
+        if (s < n) dot.classList.add("done");
+        if (s === n) dot.classList.add("active");
+        dot.innerHTML = (s < n)
+          ? '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>'
+          : s;
+      });
+      document.querySelectorAll("[data-step-bar]").forEach(function (bar) {
+        var s = Number(bar.getAttribute("data-step-bar"));
+        bar.classList.toggle("done", s < n);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // Plan selection
+    document.querySelectorAll(".plan-card").forEach(function (card) {
+      function selectPlan() {
+        document.querySelectorAll(".plan-card").forEach(function (c) {
+          c.classList.remove("selected");
+          c.setAttribute("aria-pressed", "false");
+        });
+        card.classList.add("selected");
+        card.setAttribute("aria-pressed", "true");
+        state.plan = card.getAttribute("data-plan");
+        var meta = planMeta[state.plan];
+        document.getElementById("fee-note-text").textContent = meta.fee;
+        document.getElementById("lock-amt").textContent = meta.lockAmt;
+      }
+      card.addEventListener("click", selectPlan);
+      card.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectPlan(); }
+      });
+    });
+
+    document.getElementById("to-step-2").addEventListener("click", function () {
+      document.getElementById("step2-plan").textContent = planMeta[state.plan].confirmLabel;
+      goToStep(2);
+    });
+
+    document.getElementById("back-to-1").addEventListener("click", function () { goToStep(1); });
+
+    // Payment method toggle
+    document.querySelectorAll(".method-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.querySelectorAll(".method-btn").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        state.method = btn.getAttribute("data-method");
+        document.getElementById("qr-panel").style.display = (state.method === "qr") ? "block" : "none";
+        document.getElementById("vpa-panel").style.display = (state.method === "vpa") ? "block" : "none";
+      });
+    });
+
+    // Basic VPA format validation: name@bank
+    function isValidVpa(v) {
+      return /^[a-zA-Z0-9.\-_]{2,256}@[a-zA-Z][a-zA-Z0-9.\-_]{1,64}$/.test(v.trim());
+    }
+
+    var vpaField = document.getElementById("vpa-field");
+    var vpaError = document.getElementById("vpa-error");
+    vpaField.addEventListener("input", function () {
+      vpaField.classList.remove("invalid");
+      vpaError.classList.remove("show");
+    });
+
+    document.getElementById("authorize-btn").addEventListener("click", function () {
+      if (state.method === "vpa") {
+        var v = vpaField.value;
+        if (!isValidVpa(v)) {
+          vpaField.classList.add("invalid");
+          vpaError.classList.add("show");
+          vpaField.focus();
+          return;
+        }
+        state.vpa = v.trim();
+      }
+      authorizeMandate();
+    });
+
+    function authorizeMandate() {
+      var btn = document.getElementById("authorize-btn");
+      var originalText = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '<span class="spinner"></span> Connecting to UPI…';
+
+      // STUB: simulating gateway round-trip. Replace with real API call — see comment block above.
+      setTimeout(function () {
+        btn.disabled = false;
+        btn.innerHTML = originalText;
+
+        var meta = planMeta[state.plan];
+        var refNum = "OAN-" + Math.floor(10000 + Math.random() * 89999);
+        document.getElementById("confirm-detail").innerHTML =
+          "Your " + meta.confirmLabel + " mandate is active.<br>First debit: 1 July 2026 · Mandate ref. #" + refNum;
+
+        goToStep(3);
+      }, 1400);
+    }
+  </script>
+</body>
+</html>
